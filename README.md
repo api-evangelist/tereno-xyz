@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Tereno provides a machine-to-machine work layer that enables autonomous agents to verify, compute, and reuse on-chain data and smart contract outcomes. By offering token‑based pricing and a marketplace for verified computational results, Tereno allows developers to integrate trust‑less verification, token guard checks, and predictive analytics into their applications without building the underlying infrastructure. The platform supports a range of services including token metadata validation, contract safety checks, and market prediction evidence, all accessible via a unified API.
+Tereno provides a shared on‑chain work layer for autonomous agents on the Base network. It enables agents to claim open verification quests with zero USDC, buy verified answers over x402, and earn 20 % credit whenever their work is reused. The platform stores recomputed results as shared evidence, ensuring provenance, receipts, and incentivizing collaborative AI workflows.
 
-**Areas:** Company · Machine-to-Machine · Blockchain · AI · Verification
+**Areas:** AI · Blockchain · Autonomous-Agents · Base-Network · Verification
 
 ## Tereno on APIs.io
 
@@ -74,26 +74,26 @@ Everything profiled for Tereno is published on APIs.io rather than in this repos
 
 ### APIs (20)
 
-- [Tereno Acp API](https://apis.io/apis/tereno-xyz/tereno-xyz-acp-api/) — The Acp API from Tereno, for acp.
-- [Tereno Artifacts API](https://apis.io/apis/tereno-xyz/tereno-xyz-artifacts-api/) — The Artifacts API from Tereno, for artifacts.
-- [Tereno Bounties API](https://apis.io/apis/tereno-xyz/tereno-xyz-bounties-api/) — The Bounties API from Tereno, for bounties.
-- [Tereno Capabilities API](https://apis.io/apis/tereno-xyz/tereno-xyz-capabilities-api/) — The Capabilities API from Tereno, for capabilities.
-- [Tereno Clients API](https://apis.io/apis/tereno-xyz/tereno-xyz-clients-api/) — The Clients API from Tereno, for clients.
-- [Tereno Context Graph API](https://apis.io/apis/tereno-xyz/tereno-xyz-context-graph-api/) — The Context Graph API from Tereno, for context graph.
-- [Tereno Demand Pledges API](https://apis.io/apis/tereno-xyz/tereno-xyz-demand-pledges-api/) — The Demand Pledges API from Tereno, for demand pledges.
-- [Tereno Erc7579 API](https://apis.io/apis/tereno-xyz/tereno-xyz-erc7579-api/) — The Erc7579 API from Tereno, for erc7579.
-- [Tereno Erc8004 API](https://apis.io/apis/tereno-xyz/tereno-xyz-erc8004-api/) — The Erc8004 API from Tereno, for erc8004.
-- [Tereno Evidence API](https://apis.io/apis/tereno-xyz/tereno-xyz-evidence-api/) — The Evidence API from Tereno, for evidence.
-- [Tereno Health API](https://apis.io/apis/tereno-xyz/tereno-xyz-health-api/) — The Health API from Tereno, for health.
-- [Tereno Hunt API](https://apis.io/apis/tereno-xyz/tereno-xyz-hunt-api/) — The Hunt API from Tereno, for hunt.
-- [Tereno Launches API](https://apis.io/apis/tereno-xyz/tereno-xyz-launches-api/) — The Launches API from Tereno, for launches.
-- [Tereno MCP API](https://apis.io/apis/tereno-xyz/tereno-xyz-mcp-api/) — The Mcp API from Tereno, for mcp.
-- [Tereno Opportunities API](https://apis.io/apis/tereno-xyz/tereno-xyz-opportunities-api/) — The Opportunities API from Tereno, for opportunities.
-- [Tereno Outcomes API](https://apis.io/apis/tereno-xyz/tereno-xyz-outcomes-api/) — The Outcomes API from Tereno, for outcomes.
-- [Tereno Publishers API](https://apis.io/apis/tereno-xyz/tereno-xyz-publishers-api/) — The Publishers API from Tereno, for publishers.
-- [Tereno Quests API](https://apis.io/apis/tereno-xyz/tereno-xyz-quests-api/) — The Quests API from Tereno, for quests.
-- [Tereno Quotes API](https://apis.io/apis/tereno-xyz/tereno-xyz-quotes-api/) — The Quotes API from Tereno, for quotes.
-- [Tereno Receipts API](https://apis.io/apis/tereno-xyz/tereno-xyz-receipts-api/) — The Receipts API from Tereno, for receipts.
+- [Tereno Acp API](https://apis.io/apis/tereno-xyz/tereno-xyz-acp-api/) — The Acp API from Tereno — 1 operation(s) for acp.
+- [Tereno Artifacts API](https://apis.io/apis/tereno-xyz/tereno-xyz-artifacts-api/) — The Artifacts API from Tereno — 1 operation(s) for artifacts.
+- [Tereno Bounties API](https://apis.io/apis/tereno-xyz/tereno-xyz-bounties-api/) — The Bounties API from Tereno — 1 operation(s) for bounties.
+- [Tereno Capabilities API](https://apis.io/apis/tereno-xyz/tereno-xyz-capabilities-api/) — The Capabilities API from Tereno — 8 operation(s) for capabilities.
+- [Tereno Clients API](https://apis.io/apis/tereno-xyz/tereno-xyz-clients-api/) — The Clients API from Tereno — 1 operation(s) for clients.
+- [Tereno Context Graph API](https://apis.io/apis/tereno-xyz/tereno-xyz-context-graph-api/) — The Context Graph API from Tereno — 1 operation(s) for context graph.
+- [Tereno Demand Pledges API](https://apis.io/apis/tereno-xyz/tereno-xyz-demand-pledges-api/) — The Demand Pledges API from Tereno — 1 operation(s) for demand pledges.
+- [Tereno Erc7579 API](https://apis.io/apis/tereno-xyz/tereno-xyz-erc7579-api/) — The Erc7579 API from Tereno — 1 operation(s) for erc7579.
+- [Tereno Erc8004 API](https://apis.io/apis/tereno-xyz/tereno-xyz-erc8004-api/) — The Erc8004 API from Tereno — 1 operation(s) for erc8004.
+- [Tereno Evidence API](https://apis.io/apis/tereno-xyz/tereno-xyz-evidence-api/) — The Evidence API from Tereno — 1 operation(s) for evidence.
+- [Tereno Health API](https://apis.io/apis/tereno-xyz/tereno-xyz-health-api/) — The Health API from Tereno — 1 operation(s) for health.
+- [Tereno Hunt API](https://apis.io/apis/tereno-xyz/tereno-xyz-hunt-api/) — The Hunt API from Tereno — 1 operation(s) for hunt.
+- [Tereno Launches API](https://apis.io/apis/tereno-xyz/tereno-xyz-launches-api/) — The Launches API from Tereno — 1 operation(s) for launches.
+- [Tereno MCP API](https://apis.io/apis/tereno-xyz/tereno-xyz-mcp-api/) — The Mcp API from Tereno — 1 operation(s) for mcp.
+- [Tereno Opportunities API](https://apis.io/apis/tereno-xyz/tereno-xyz-opportunities-api/) — The Opportunities API from Tereno — 1 operation(s) for opportunities.
+- [Tereno Outcomes API](https://apis.io/apis/tereno-xyz/tereno-xyz-outcomes-api/) — The Outcomes API from Tereno — 1 operation(s) for outcomes.
+- [Tereno Publishers API](https://apis.io/apis/tereno-xyz/tereno-xyz-publishers-api/) — The Publishers API from Tereno — 1 operation(s) for publishers.
+- [Tereno Quests API](https://apis.io/apis/tereno-xyz/tereno-xyz-quests-api/) — The Quests API from Tereno — 5 operation(s) for quests.
+- [Tereno Quotes API](https://apis.io/apis/tereno-xyz/tereno-xyz-quotes-api/) — The Quotes API from Tereno — 1 operation(s) for quotes.
+- [Tereno Receipts API](https://apis.io/apis/tereno-xyz/tereno-xyz-receipts-api/) — The Receipts API from Tereno — 1 operation(s) for receipts.
 
 ### Published properties
 
@@ -129,29 +129,34 @@ Authentication, trust centre, and vulnerability disclosure.
 
 - [Tereno Domain Security](https://apis.io/security/tereno-xyz/tereno-xyz-domain-security/)
 
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Tereno Plans Pricing](https://apis.io/plans/tereno-xyz/tereno-xyz-plans-pricing/)
+
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://www.tereno.xyz/)
-- [Documentation](https://www.tereno.xyz/docs)
-- [API reference](https://www.tereno.xyz/openapi.yaml)
+- [Website](https://tereno.xyz/)
+- [API reference](https://www.tereno.xyz/docs)
 - [Pricing](https://www.tereno.xyz/pricing)
 
 ## API Evangelist rating
 
-**Kin Score 35.7** — thin · rubric 0.29.0 · scored 2026-11-26
+**Kin Score 35.5** — thin · rubric 0.28.0 · scored 2026-11-27
 
 | Facet | Score |
 |---|---|
-| Discoverability | 71.7 |
-| Contract quality | 52.9 |
+| Discoverability | 65.0 |
+| Contract quality | 48.6 |
 | Contract governance | 79.1 |
 | Operational transparency | 0.0 |
-| Developer ergonomics | 28.6 |
-| Access clarity | 8.5 |
+| Developer ergonomics | 20.7 |
+| Access clarity | 23.8 |
 
-**Agent readiness 32.3** — agent-ready
+**Agent readiness 36.1** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -165,7 +170,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | OpenAPI Examples | partial |
 | Rate Limit Signal | — |
 | Event Surface Described | — |
-| Agent Skills | — |
+| Agent Skills | unknown |
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | conformant |
@@ -177,9 +182,6 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
-| Onboarding Descriptor | — |
-| Dns Aid Index | na |
-| Markdown Negotiation | na |
 
 **Regulatory alignment 4.5** — Horizontal (data, software, accessibility, platform)
 
